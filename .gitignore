@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+_du_lieu/
+kho_video/
+_lam_viec/
+chrome_profile/
+*.lock
+8_DangYouTube/kenh.json

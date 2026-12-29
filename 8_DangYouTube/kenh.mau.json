@@ -1,0 +1,15 @@
+{
+ "_ghi_chu": "Mã kênh: c<số> ứng với thư mục kho _<số>.<Tên kênh> (c1 ↔ _1.Ten Kenh). channel_id (UC...) lấy ở YouTube Studio > Cài đặt > Kênh > Cài đặt nâng cao. tu_bat_quang_cao: true chỉ khi kênh đã bật kiếm tiền và video an toàn cho quảng cáo. tap_da_tu_dang: tên thư mục tập đã đăng ngoài app (app bỏ qua).",
+ "c1": {
+  "ten": "Tên kênh 1",
+  "channel_id": "",
+  "tu_bat_quang_cao": false,
+  "tap_da_tu_dang": []
+ },
+ "c2": {
+  "ten": "Tên kênh 2",
+  "channel_id": "",
+  "tu_bat_quang_cao": false,
+  "tap_da_tu_dang": []
+ }
+}
